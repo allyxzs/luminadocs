@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 690 160" role="img" aria-labelledby="title description">
+<title id="title">LuminaDocs — atlas de arquiteturas</title><desc id="description">Marca do LuminaDocs em verde escuro e terracota</desc>
+<rect width="690" height="160" rx="22" fill="#f4f0e5"/>
+<svg x="20" y="20" width="120" height="120" viewBox="0 0 160 160"><rect width="160" height="160" rx="32" fill="#173c35"/><path d="M22 99 C42 48 81 32 134 46 M26 124 C67 109 84 84 135 118 M40 26 C67 52 111 55 135 86" fill="none" stroke="#e6dfc6" stroke-opacity=".42" stroke-width="2" stroke-linecap="round"/><path d="M41 104 75 66 112 79 127 44 M75 66 100 120 112 79" fill="none" stroke="#f5e9c7" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="41" cy="104" r="7" fill="#f1e7cb"/><circle cx="75" cy="66" r="9" fill="#e6704b"/><circle cx="112" cy="79" r="7" fill="#f1e7cb"/><circle cx="127" cy="44" r="6" fill="#f1e7cb"/><circle cx="100" cy="120" r="6" fill="#f1e7cb"/><circle cx="75" cy="66" r="18" fill="none" stroke="#e6704b" stroke-width="1.5" stroke-dasharray="3 5"/></svg>
+<text x="165" y="87" fill="#173c35" font-family="Georgia, 'Times New Roman', serif" font-size="55" font-weight="bold" letter-spacing="-2">Lumina<tspan fill="#bd573a">Docs</tspan></text>
+<text x="168" y="117" fill="#507069" font-family="Arial, sans-serif" font-size="12" letter-spacing="3">ATLAS PARA CÓDIGO VIVO</text>
+</svg>
